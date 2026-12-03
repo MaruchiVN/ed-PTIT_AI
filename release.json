@@ -1,14 +1,14 @@
 ﻿{
-  "version": "2.0.3",
-  "notes": "Codex AI tự soạn Writing và điền vào ô trống.\nWriting tự bấm AI Feedback và chuyển câu khi ED ghi nhận hoàn thành.\nAI hỗ trợ xử lý khi bài bị kẹt, kèm lịch sử các lần thử.\nLưu lựa chọn Tự chuyển bài và trạng thái Test theo từng tab.\nKhôi phục phiên Test khi trang tải lại hoặc bộ nhớ tạm bị mất.\nTheme, logo theo theme, chỉnh kích thước bảng và tốc độ thao tác 1x–5x.",
+  "version": "2.1.0",
+  "notes": "Giao diện mới cùng nhân vật và khuôn viên PTIT.\nCodex AI hỗ trợ Writing và xử lý bài bị kẹt.\nGhi nhớ tùy chọn và khôi phục phiên Test.\nCài đặt, cập nhật và bộ nối AI trong menu ba sọc.\nMục User dành cho quản trị viên.",
   "standard": {
-    "asset": "ED-Test-Helper-v2.0.3.zip",
-    "sha256": "6b741e4cda114977491763f468d13799dd90d297b203111503be77799c13a83c",
+    "asset": "PendEd-v2.1.0.zip",
+    "sha256": "c3cb6fbd07a6fe335296c7289a525035c5f7818b4c981bad3e824e8c93701115",
     "root": "ed-test-helper"
   },
   "key": {
-    "asset": "ED-Test-Helper-Key-v2.0.3.zip",
-    "sha256": "4158e06d6db1136b889ca7cdb21987d60fa9b2626e7ad36ea3f43edc31c9ec9e",
+    "asset": "PendEd-Key-v2.1.0.zip",
+    "sha256": "d65700ff1676386f282ae05cb824363955fe9fedd6b855709eb8dec577028b60",
     "root": "ed-test-helper-licensed"
   }
 }

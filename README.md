@@ -1,26 +1,23 @@
-# ED Test Helper
+# PendEd
 
-Tải extension trong [Releases](https://github.com/MaruchiVN/ed-PTIT_AI/releases/latest).
+Tiện ích hỗ trợ học English Discoveries, có Codex AI hỗ trợ Writing và xử lý bài bị kẹt.
 
-- **Bản thường** dùng gói ED-Test-Helper-v*.zip.
-- **Bản key** dùng gói ED-Test-Helper-Key-v*.zip.
+## Tải và cài
 
-## Cài lần đầu
+Tải gói PendEd-Key-v*.zip trong Releases, giải nén vào một thư mục cố định.
+Mở chrome://extensions, brave://extensions hoặc edge://extensions.
+Bật Developer mode, chọn Load unpacked và chọn thư mục chứa manifest.json.
 
-1. Tải gói phù hợp và giải nén vào thư mục cố định.
-2. Mở chrome://extensions, brave://extensions hoặc edge://extensions.
-3. Bật Developer mode.
-4. Bấm Load unpacked và chọn thư mục chứa manifest.json.
-5. Làm mới tab English Discoveries.
+Đã cài bản ED Test Helper từ trước? Cập nhật vào đúng thư mục đang dùng để giữ đường dẫn cài đặt.
+Sau khi cập nhật, bấm Tải lại trên thẻ tiện ích và làm mới tab bài học.
+Bản key cần được kích hoạt trong Cài đặt.
 
-## Cập nhật
+## App tải và cập nhật
 
-Giải nén bản mới vào đúng thư mục extension đang dùng, bấm Tải lại trên thẻ ED Test Helper rồi làm mới tab bài học. Giữ cùng đường dẫn để trình duyệt tiếp tục dùng bản cài hiện tại.
+App PendEd được cung cấp riêng. Ghi chú phiên bản và tệp tải về được lấy từ Releases.
+Repo chỉ chứa các gói tool, thông tin cập nhật và cấu hình xác minh admin đã băm.
 
-App tải và cập nhật được cung cấp riêng. App đọc release.json và tải các gói trong GitHub Releases.
+## Phát hành
 
-## Phát hành bản mới
-
-Thay hai gói trong packages/, cập nhật phiên bản và SHA-256 trong release.json, sửa RELEASE_NOTES.md, rồi đẩy tag v<phiên-bản>. GitHub Actions sẽ tạo Release với các gói tương ứng.
-
-Repo cần bật GitHub Actions. Workflow dùng quyền contents write của repo để đính kèm tệp vào Release.
+Thay gói trong packages, cập nhật release.json cùng SHA-256, sửa RELEASE_NOTES.md, đẩy tag v<phiên-bản>.
+GitHub Actions tạo Release từ các gói được chỉ định trong release.json.
