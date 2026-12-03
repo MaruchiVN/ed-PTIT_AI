@@ -1,0 +1,14 @@
+﻿{
+  "version": "2.0.3",
+  "notes": "Codex AI tự soạn Writing và điền vào ô trống.\nWriting tự bấm AI Feedback và chuyển câu khi ED ghi nhận hoàn thành.\nAI hỗ trợ xử lý khi bài bị kẹt, kèm lịch sử các lần thử.\nLưu lựa chọn Tự chuyển bài và trạng thái Test theo từng tab.\nKhôi phục phiên Test khi trang tải lại hoặc bộ nhớ tạm bị mất.\nTheme, logo theo theme, chỉnh kích thước bảng và tốc độ thao tác 1x–5x.",
+  "standard": {
+    "asset": "ED-Test-Helper-v2.0.3.zip",
+    "sha256": "6b741e4cda114977491763f468d13799dd90d297b203111503be77799c13a83c",
+    "root": "ed-test-helper"
+  },
+  "key": {
+    "asset": "ED-Test-Helper-Key-v2.0.3.zip",
+    "sha256": "4158e06d6db1136b889ca7cdb21987d60fa9b2626e7ad36ea3f43edc31c9ec9e",
+    "root": "ed-test-helper-licensed"
+  }
+}

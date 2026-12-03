@@ -1,0 +1,33 @@
+name: Publish extension release
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate packages
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, zipfile
+          data = json.loads(pathlib.Path('release.json').read_text(encoding='utf-8-sig'))
+          assert os.environ['GITHUB_REF_NAME'] == 'v' + data['version']
+          for kind in ('standard', 'key'):
+              package = data[kind]
+              archive = pathlib.Path('packages') / package['asset']
+              assert archive.name == package['asset']
+              assert hashlib.sha256(archive.read_bytes()).hexdigest() == package['sha256']
+              with zipfile.ZipFile(archive) as zipped:
+                  manifest = json.loads(zipped.read(package['root'] + '/manifest.json'))
+                  assert manifest['version'] == data['version']
+                  assert zipped.testzip() is None
+      - name: Publish download files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh release create "$GITHUB_REF_NAME" packages/*.zip release.json --title "ED Test Helper $GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --verify-tag --latest
