@@ -1,6 +1,6 @@
-﻿{
+{
   "version": "2.1.0",
-  "notes": "Giao diện mới cùng nhân vật và khuôn viên PTIT.\nCodex AI hỗ trợ Writing và xử lý bài bị kẹt.\nGhi nhớ tùy chọn và khôi phục phiên Test.\nCài đặt, cập nhật và bộ nối AI trong menu ba sọc.\nMục User dành cho quản trị viên.",
+  "notes": "Giao diện trắng–đỏ PTIT, kính mờ bo góc không viền.\nMenu mới, font Nunito và tiêu đề thư pháp.\nHỗ trợ Codex AI Writing và xử lý bài bị kẹt.\nGhi nhớ tùy chọn, khôi phục phiên Test.",
   "standard": {
     "asset": "PendEd-v2.1.0.zip",
     "sha256": "c3cb6fbd07a6fe335296c7289a525035c5f7818b4c981bad3e824e8c93701115",

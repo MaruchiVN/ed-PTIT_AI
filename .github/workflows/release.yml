@@ -32,4 +32,4 @@ jobs:
         run: |
           STANDARD=$(python -c "import json; print(json.load(open('release.json', encoding='utf-8-sig'))['standard']['asset'])")
           KEY=$(python -c "import json; print(json.load(open('release.json', encoding='utf-8-sig'))['key']['asset'])")
-          gh release create "$GITHUB_REF_NAME" "packages/$STANDARD" "packages/$KEY" release.json --title "ED Test Helper $GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --verify-tag --latest
+          gh release create "$GITHUB_REF_NAME" "packages/$STANDARD" "packages/$KEY" release.json --title "PendEd $GITHUB_REF_NAME" --notes-file RELEASE_NOTES.md --verify-tag --latest
