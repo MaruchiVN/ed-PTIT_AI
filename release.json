@@ -1,14 +1,14 @@
 {
-  "version": "2.1.1",
-  "notes": "Sửa Interact 2: nhận diện đúng Start mở đầu trong khung câu trả lời bị làm mờ.\nƯu tiên Start khi đã sẵn sàng, chỉ chọn vai khi cần mở khóa.\nAI nhận diện được Start và thử trực tiếp khi gặp lỗi khóa Start.\nChỉ Next sau khi trang xác nhận hoàn thành.",
+  "version": "2.1.2",
+  "notes": "Nhận diện phần nền chưa đồng bộ khi chuyển Practice sang Test.\nThêm nút Tải lại tiện ích, có chặn tải lại khi tool còn chạy.\nGhi rõ phiên bản và phản hồi phần nền trong mẫu chẩn đoán.\nGiữ bản sửa Start mở đầu của Interact 2 từ 2.1.1.",
   "standard": {
-    "asset": "PendEd-v2.1.1.zip",
-    "sha256": "8d2c05f3c986933e7a4e3713d96e0c14fc44a84984631350a45f6f0d9f400acc",
+    "asset": "PendEd-v2.1.2.zip",
+    "sha256": "4a38b9eba99e212e84fde5c8ec3da8168e5c3a2dd26f90623cdb0bcb04c68836",
     "root": "ed-test-helper"
   },
   "key": {
-    "asset": "PendEd-Key-v2.1.1.zip",
-    "sha256": "b600fac876a5bc4d30dfd2d3640af64d259b4950d954c5dfc67fc9b6a7fc0c1a",
+    "asset": "PendEd-Key-v2.1.2.zip",
+    "sha256": "6997ca1222b713b63ec63fdfc8b6192107aeb385953e473fdcc5bfb604af516d",
     "root": "ed-test-helper-licensed"
   }
 }
