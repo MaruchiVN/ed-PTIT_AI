@@ -1,8 +1,8 @@
-# PendEd 2.1.0
+# PendEd 2.1.1
 
-- Đổi tên ED Test Helper thành PendEd.
-- Giữ luồng AI Writing, AI hỗ trợ xử lý lỗi và khôi phục phiên Test.
-- App PendEd được cung cấp riêng, đăng nhập quản trị qua biểu tượng tài khoản.
-- Cập nhật gói key vào thư mục cũ, tải lại tiện ích rồi làm mới trang bài học.
+- Sửa bài Interact 2 không bấm Start khi nút nằm trong khung câu trả lời bị làm mờ.
+- Ưu tiên Start đã sẵn sàng, giữ bước chọn vai cho những bài thực sự cần mở khóa nút.
+- Cho AI nhận diện Start mở đầu và thử trực tiếp khi gặp lỗi khóa Start.
+- Giữ kiểm tra trạng thái hoàn thành trước khi Next, chặn nút bị khóa thật hoặc bị che.
 
-Cấu hình đối chiếu tài khoản admin sử dụng PBKDF2-SHA256. Cơ chế đối chiếu phía ứng dụng chỉ phục vụ giao diện admin.
+Sau khi cập nhật tool, bấm Tải lại thẻ tiện ích và làm mới tab bài học.

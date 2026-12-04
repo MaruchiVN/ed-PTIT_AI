@@ -1,14 +1,14 @@
 {
-  "version": "2.1.0",
-  "notes": "Giao diện trắng–đỏ PTIT, kính mờ bo góc không viền.\nMenu mới, font Nunito và tiêu đề thư pháp.\nHỗ trợ Codex AI Writing và xử lý bài bị kẹt.\nGhi nhớ tùy chọn, khôi phục phiên Test.",
+  "version": "2.1.1",
+  "notes": "Sửa Interact 2: nhận diện đúng Start mở đầu trong khung câu trả lời bị làm mờ.\nƯu tiên Start khi đã sẵn sàng, chỉ chọn vai khi cần mở khóa.\nAI nhận diện được Start và thử trực tiếp khi gặp lỗi khóa Start.\nChỉ Next sau khi trang xác nhận hoàn thành.",
   "standard": {
-    "asset": "PendEd-v2.1.0.zip",
-    "sha256": "c3cb6fbd07a6fe335296c7289a525035c5f7818b4c981bad3e824e8c93701115",
+    "asset": "PendEd-v2.1.1.zip",
+    "sha256": "8d2c05f3c986933e7a4e3713d96e0c14fc44a84984631350a45f6f0d9f400acc",
     "root": "ed-test-helper"
   },
   "key": {
-    "asset": "PendEd-Key-v2.1.0.zip",
-    "sha256": "d65700ff1676386f282ae05cb824363955fe9fedd6b855709eb8dec577028b60",
+    "asset": "PendEd-Key-v2.1.1.zip",
+    "sha256": "b600fac876a5bc4d30dfd2d3640af64d259b4950d954c5dfc67fc9b6a7fc0c1a",
     "root": "ed-test-helper-licensed"
   }
 }
