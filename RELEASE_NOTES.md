@@ -1,9 +1,8 @@
-# PendEd 2.1.2
+# PendEd 2.1.3
 
-- Nhận diện tình huống trang dùng code mới nhưng phần nền chưa được tải lại khi chuyển Practice sang Test.
-- Thay lỗi chung “Yêu cầu không hợp lệ” bằng hướng dẫn đồng bộ tiện ích và tải lại trang, giữ nguyên bài khi chưa lưu được phiên Test.
-- Thêm nút Tải lại tiện ích trong popup, chặn thao tác này khi tool còn đang chạy trên tab ED.
-- Ghi phiên bản phần nền và phản hồi lưu phiên vào dữ liệu chẩn đoán.
-- Bao gồm bản sửa bấm Start mở đầu Interact 2 của 2.1.1.
+- Sửa câu ghi âm đã hoàn thành vẫn gọi AI do bị nhận nhầm là câu trắc nghiệm.
+- Kiểm tra đúng dấu Completed task của câu hiện tại, đóng See Answer rồi chuyển tiếp khi Next sẵn sàng.
+- Câu chưa hoàn thành hoặc đang yêu cầu làm lại vẫn được giữ nguyên.
+- Bao gồm các bản sửa Start và đồng bộ phần nền trước đó.
 
-Sau khi cập nhật: dừng tool, vào trang quản lý tiện ích bấm Tải lại PendEd, rồi F5 tab bài học và chạy tiếp.
+Sau cập nhật, Tải lại tiện ích và F5 trang bài học.

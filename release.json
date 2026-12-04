@@ -1,14 +1,14 @@
 {
-  "version": "2.1.2",
-  "notes": "Nhận diện phần nền chưa đồng bộ khi chuyển Practice sang Test.\nThêm nút Tải lại tiện ích, có chặn tải lại khi tool còn chạy.\nGhi rõ phiên bản và phản hồi phần nền trong mẫu chẩn đoán.\nGiữ bản sửa Start mở đầu của Interact 2 từ 2.1.1.",
+  "version": "2.1.3",
+  "notes": "Ưu tiên trạng thái Completed task của câu ghi âm trước khi nhận diện câu hỏi.\nCâu ghi âm đã hoàn thành sẽ đóng See Answer và Next, không gọi AI lặp lại.\nTiếp tục chờ nếu Next bị khóa, không bỏ qua câu chưa hoàn thành.\nBao gồm bản sửa Start và đồng bộ phần nền của 2.1.1–2.1.2.",
   "standard": {
-    "asset": "PendEd-v2.1.2.zip",
-    "sha256": "4a38b9eba99e212e84fde5c8ec3da8168e5c3a2dd26f90623cdb0bcb04c68836",
+    "asset": "PendEd-v2.1.3.zip",
+    "sha256": "e193d8ed78cf1f66ab529bf2006c45573c4ece7b0bc7da974ed5962198c21229",
     "root": "ed-test-helper"
   },
   "key": {
-    "asset": "PendEd-Key-v2.1.2.zip",
-    "sha256": "6997ca1222b713b63ec63fdfc8b6192107aeb385953e473fdcc5bfb604af516d",
+    "asset": "PendEd-Key-v2.1.3.zip",
+    "sha256": "92f397f1ae780fd158f1404f03b4335dfa62ea059934c51822ac5b2ffb6fe34d",
     "root": "ed-test-helper-licensed"
   }
 }
