@@ -1,8 +1,8 @@
-# PendEd 2.1.3
+# PendEd 2.1.4
 
-- Sửa câu ghi âm đã hoàn thành vẫn gọi AI do bị nhận nhầm là câu trắc nghiệm.
-- Kiểm tra đúng dấu Completed task của câu hiện tại, đóng See Answer rồi chuyển tiếp khi Next sẵn sàng.
-- Câu chưa hoàn thành hoặc đang yêu cầu làm lại vẫn được giữ nguyên.
-- Bao gồm các bản sửa Start và đồng bộ phần nền trước đó.
+- Explore đã được ED ghi nhận hoàn thành sẽ chuyển tiếp, không phát lại video hoặc gọi AI chờ phát.
+- Đọc lại phần tử video hiện tại khi trang thay trình phát, tránh chờ nhầm video cũ.
+- Tiếp tục chặn Next khi video chưa phát và bài chưa được ghi nhận hoàn thành, hoặc nút Next còn khóa.
+- Bao gồm các bản sửa ghi âm, Start và đồng bộ phần nền của những bản trước.
 
 Sau cập nhật, Tải lại tiện ích và F5 trang bài học.

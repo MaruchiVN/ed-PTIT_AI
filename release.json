@@ -1,14 +1,14 @@
 {
-  "version": "2.1.3",
-  "notes": "Ưu tiên trạng thái Completed task của câu ghi âm trước khi nhận diện câu hỏi.\nCâu ghi âm đã hoàn thành sẽ đóng See Answer và Next, không gọi AI lặp lại.\nTiếp tục chờ nếu Next bị khóa, không bỏ qua câu chưa hoàn thành.\nBao gồm bản sửa Start và đồng bộ phần nền của 2.1.1–2.1.2.",
+  "version": "2.1.4",
+  "notes": "Explore đã được ED ghi nhận hoàn thành sẽ Next, không phát lại hay gọi AI chờ video.\nĐọc lại video hiện tại khi trang thay trình phát, tránh chờ nhầm video cũ.\nGiữ chặn Next khi video chưa phát và bài chưa hoàn thành.\nBao gồm các bản sửa ghi âm, Start và đồng bộ phần nền trước đó.",
   "standard": {
-    "asset": "PendEd-v2.1.3.zip",
-    "sha256": "e193d8ed78cf1f66ab529bf2006c45573c4ece7b0bc7da974ed5962198c21229",
+    "asset": "PendEd-v2.1.4.zip",
+    "sha256": "d5aa16f63338c3e7c86c77037d40ffdd9eb3adf6f714bc43a38cb1d8efb88b85",
     "root": "ed-test-helper"
   },
   "key": {
-    "asset": "PendEd-Key-v2.1.3.zip",
-    "sha256": "92f397f1ae780fd158f1404f03b4335dfa62ea059934c51822ac5b2ffb6fe34d",
+    "asset": "PendEd-Key-v2.1.4.zip",
+    "sha256": "d40fac9e7667e3f68ee16afcbf39ea5cd28377063a6e056eff33d2825b65131b",
     "root": "ed-test-helper-licensed"
   }
 }
