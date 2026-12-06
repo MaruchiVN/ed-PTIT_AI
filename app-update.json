@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "version": "2.3.0",
+  "url": "https://github.com/MaruchiVN/ed-PTIT_AI/releases/download/app-v2.3.0/PendEd.exe",
+  "sha256": "7694f95b73fb8f252d6ddeb22b91cf2b9eeab51699a45bb38ae9ba589f95e70d",
+  "notes": "Thêm cài / cập nhật Codex CLI Windows, đăng nhập ChatGPT, kiểm tra trạng thái và mở bộ nối ngay trong app. Giữ nguyên cài đặt và key."
+}

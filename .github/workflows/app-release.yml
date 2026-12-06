@@ -1,0 +1,32 @@
+name: Publish PendEd app
+on:
+  push:
+    tags:
+      - 'app-v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate app package
+        shell: python
+        run: |
+          import hashlib, json, os, pathlib, shutil
+          data = json.loads(pathlib.Path('app-update.json').read_text(encoding='utf-8-sig'))
+          version = data['version']
+          tag = os.environ['GITHUB_REF_NAME']
+          assert tag == 'app-v' + version
+          package = pathlib.Path('app-packages') / ('PendEd-v' + version + '.exe')
+          content = package.read_bytes()
+          assert content[:2] == b'MZ'
+          assert hashlib.sha256(content).hexdigest() == data['sha256']
+          assert data['url'] == 'https://github.com/' + os.environ['GITHUB_REPOSITORY'] + '/releases/download/' + tag + '/PendEd.exe'
+          shutil.copyfile(package, pathlib.Path(os.environ['RUNNER_TEMP']) / 'PendEd.exe')
+      - name: Publish app download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/PendEd.exe" app-update.json --title "PendEd App $GITHUB_REF_NAME" --notes "Cài và cập nhật Codex CLI Windows; đăng nhập ChatGPT và kiểm tra kết nối ngay trong app." --verify-tag --latest=false
